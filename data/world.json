@@ -1,0 +1,2149 @@
+{
+  "grants": {
+    "G0001": {
+      "amount_usd": 30000,
+      "duration_months": 36,
+      "field": "computational biology",
+      "funder": "Public Science Council",
+      "id": "G0001",
+      "researcher_id": "R020",
+      "title": "Open computational biology",
+      "year": 2022
+    },
+    "G0002": {
+      "amount_usd": 625000,
+      "duration_months": 12,
+      "field": "climate modeling",
+      "funder": "Halden Foundation",
+      "id": "G0002",
+      "researcher_id": "R014",
+      "title": "Longitudinal climate modeling",
+      "year": 2018
+    },
+    "G0003": {
+      "amount_usd": 570000,
+      "duration_months": 18,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0003",
+      "researcher_id": "R016",
+      "title": "Comparative neuroscience",
+      "year": 2023
+    },
+    "G0004": {
+      "amount_usd": 370000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0004",
+      "researcher_id": "R019",
+      "title": "Open cryptography",
+      "year": 2019
+    },
+    "G0005": {
+      "amount_usd": 1075000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0005",
+      "researcher_id": "R023",
+      "title": "Adaptive cryptography",
+      "year": 2018
+    },
+    "G0006": {
+      "amount_usd": 1135000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0006",
+      "researcher_id": "R024",
+      "title": "Distributed cryptography",
+      "year": 2024
+    },
+    "G0007": {
+      "amount_usd": 595000,
+      "duration_months": 36,
+      "field": "climate modeling",
+      "funder": "Civic Research Fund",
+      "id": "G0007",
+      "researcher_id": "R029",
+      "title": "Distributed climate modeling",
+      "year": 2017
+    },
+    "G0008": {
+      "amount_usd": 620000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0008",
+      "researcher_id": "R024",
+      "title": "Adaptive cryptography",
+      "year": 2024
+    },
+    "G0009": {
+      "amount_usd": 910000,
+      "duration_months": 48,
+      "field": "network theory",
+      "funder": "Civic Research Fund",
+      "id": "G0009",
+      "researcher_id": "R057",
+      "title": "Scaling network theory",
+      "year": 2019
+    },
+    "G0010": {
+      "amount_usd": 100000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0010",
+      "researcher_id": "R041",
+      "title": "Longitudinal cryptography",
+      "year": 2022
+    },
+    "G0011": {
+      "amount_usd": 1320000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0011",
+      "researcher_id": "R008",
+      "title": "Adaptive cryptography",
+      "year": 2017
+    },
+    "G0012": {
+      "amount_usd": 1100000,
+      "duration_months": 36,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0012",
+      "researcher_id": "R054",
+      "title": "Scaling climate modeling",
+      "year": 2019
+    },
+    "G0013": {
+      "amount_usd": 240000,
+      "duration_months": 18,
+      "field": "network theory",
+      "funder": "Civic Research Fund",
+      "id": "G0013",
+      "researcher_id": "R025",
+      "title": "Longitudinal network theory",
+      "year": 2022
+    },
+    "G0014": {
+      "amount_usd": 1270000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0014",
+      "researcher_id": "R028",
+      "title": "Adaptive cryptography",
+      "year": 2016
+    },
+    "G0015": {
+      "amount_usd": 1320000,
+      "duration_months": 12,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0015",
+      "researcher_id": "R056",
+      "title": "Scaling materials science",
+      "year": 2015
+    },
+    "G0016": {
+      "amount_usd": 275000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0016",
+      "researcher_id": "R041",
+      "title": "Foundations of cryptography",
+      "year": 2021
+    },
+    "G0017": {
+      "amount_usd": 555000,
+      "duration_months": 12,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0017",
+      "researcher_id": "R050",
+      "title": "Foundations of climate modeling",
+      "year": 2019
+    },
+    "G0018": {
+      "amount_usd": 120000,
+      "duration_months": 48,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0018",
+      "researcher_id": "R002",
+      "title": "Distributed computational biology",
+      "year": 2017
+    },
+    "G0019": {
+      "amount_usd": 1135000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0019",
+      "researcher_id": "R041",
+      "title": "Comparative cryptography",
+      "year": 2017
+    },
+    "G0020": {
+      "amount_usd": 925000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Halden Foundation",
+      "id": "G0020",
+      "researcher_id": "R005",
+      "title": "Comparative neuroscience",
+      "year": 2021
+    },
+    "G0021": {
+      "amount_usd": 185000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0021",
+      "researcher_id": "R015",
+      "title": "Open computational biology",
+      "year": 2016
+    },
+    "G0022": {
+      "amount_usd": 305000,
+      "duration_months": 18,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0022",
+      "researcher_id": "R046",
+      "title": "Scaling climate modeling",
+      "year": 2018
+    },
+    "G0023": {
+      "amount_usd": 1320000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0023",
+      "researcher_id": "R023",
+      "title": "Longitudinal cryptography",
+      "year": 2023
+    },
+    "G0024": {
+      "amount_usd": 1355000,
+      "duration_months": 24,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0024",
+      "researcher_id": "R005",
+      "title": "Scaling neuroscience",
+      "year": 2016
+    },
+    "G0025": {
+      "amount_usd": 670000,
+      "duration_months": 18,
+      "field": "computational biology",
+      "funder": "Halden Foundation",
+      "id": "G0025",
+      "researcher_id": "R015",
+      "title": "Robust computational biology",
+      "year": 2023
+    },
+    "G0026": {
+      "amount_usd": 190000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Merrow Trust",
+      "id": "G0026",
+      "researcher_id": "R004",
+      "title": "Scaling computational biology",
+      "year": 2020
+    },
+    "G0027": {
+      "amount_usd": 615000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0027",
+      "researcher_id": "R007",
+      "title": "Adaptive cryptography",
+      "year": 2016
+    },
+    "G0028": {
+      "amount_usd": 1300000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0028",
+      "researcher_id": "R011",
+      "title": "Adaptive cryptography",
+      "year": 2021
+    },
+    "G0029": {
+      "amount_usd": 125000,
+      "duration_months": 12,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0029",
+      "researcher_id": "R032",
+      "title": "Adaptive materials science",
+      "year": 2025
+    },
+    "G0030": {
+      "amount_usd": 1280000,
+      "duration_months": 36,
+      "field": "computational biology",
+      "funder": "Public Science Council",
+      "id": "G0030",
+      "researcher_id": "R052",
+      "title": "Open computational biology",
+      "year": 2020
+    },
+    "G0031": {
+      "amount_usd": 75000,
+      "duration_months": 18,
+      "field": "computational biology",
+      "funder": "Halden Foundation",
+      "id": "G0031",
+      "researcher_id": "R004",
+      "title": "Longitudinal computational biology",
+      "year": 2022
+    },
+    "G0032": {
+      "amount_usd": 1345000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0032",
+      "researcher_id": "R034",
+      "title": "Distributed materials science",
+      "year": 2021
+    },
+    "G0033": {
+      "amount_usd": 180000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Halden Foundation",
+      "id": "G0033",
+      "researcher_id": "R009",
+      "title": "Comparative neuroscience",
+      "year": 2018
+    },
+    "G0034": {
+      "amount_usd": 185000,
+      "duration_months": 12,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0034",
+      "researcher_id": "R030",
+      "title": "Robust neuroscience",
+      "year": 2018
+    },
+    "G0035": {
+      "amount_usd": 695000,
+      "duration_months": 18,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0035",
+      "researcher_id": "R055",
+      "title": "Robust computational biology",
+      "year": 2015
+    },
+    "G0036": {
+      "amount_usd": 1280000,
+      "duration_months": 48,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0036",
+      "researcher_id": "R002",
+      "title": "Robust computational biology",
+      "year": 2023
+    },
+    "G0037": {
+      "amount_usd": 1055000,
+      "duration_months": 18,
+      "field": "neuroscience",
+      "funder": "Civic Research Fund",
+      "id": "G0037",
+      "researcher_id": "R027",
+      "title": "Longitudinal neuroscience",
+      "year": 2021
+    },
+    "G0038": {
+      "amount_usd": 275000,
+      "duration_months": 18,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0038",
+      "researcher_id": "R057",
+      "title": "Longitudinal network theory",
+      "year": 2025
+    },
+    "G0039": {
+      "amount_usd": 575000,
+      "duration_months": 48,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0039",
+      "researcher_id": "R023",
+      "title": "Adaptive cryptography",
+      "year": 2019
+    },
+    "G0040": {
+      "amount_usd": 345000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Halden Foundation",
+      "id": "G0040",
+      "researcher_id": "R020",
+      "title": "Scaling computational biology",
+      "year": 2018
+    },
+    "G0041": {
+      "amount_usd": 1250000,
+      "duration_months": 24,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0041",
+      "researcher_id": "R030",
+      "title": "Longitudinal neuroscience",
+      "year": 2016
+    },
+    "G0042": {
+      "amount_usd": 485000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Public Science Council",
+      "id": "G0042",
+      "researcher_id": "R012",
+      "title": "Scaling network theory",
+      "year": 2025
+    },
+    "G0043": {
+      "amount_usd": 1195000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Merrow Trust",
+      "id": "G0043",
+      "researcher_id": "R002",
+      "title": "Distributed computational biology",
+      "year": 2018
+    },
+    "G0044": {
+      "amount_usd": 1255000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Halden Foundation",
+      "id": "G0044",
+      "researcher_id": "R006",
+      "title": "Comparative computational biology",
+      "year": 2016
+    },
+    "G0045": {
+      "amount_usd": 1185000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Halden Foundation",
+      "id": "G0045",
+      "researcher_id": "R025",
+      "title": "Adaptive network theory",
+      "year": 2019
+    },
+    "G0046": {
+      "amount_usd": 90000,
+      "duration_months": 12,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0046",
+      "researcher_id": "R051",
+      "title": "Adaptive materials science",
+      "year": 2020
+    },
+    "G0047": {
+      "amount_usd": 1320000,
+      "duration_months": 18,
+      "field": "computational biology",
+      "funder": "Public Science Council",
+      "id": "G0047",
+      "researcher_id": "R047",
+      "title": "Comparative computational biology",
+      "year": 2024
+    },
+    "G0048": {
+      "amount_usd": 405000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0048",
+      "researcher_id": "R041",
+      "title": "Comparative cryptography",
+      "year": 2016
+    },
+    "G0049": {
+      "amount_usd": 445000,
+      "duration_months": 18,
+      "field": "neuroscience",
+      "funder": "Civic Research Fund",
+      "id": "G0049",
+      "researcher_id": "R026",
+      "title": "Comparative neuroscience",
+      "year": 2020
+    },
+    "G0050": {
+      "amount_usd": 1235000,
+      "duration_months": 24,
+      "field": "climate modeling",
+      "funder": "Civic Research Fund",
+      "id": "G0050",
+      "researcher_id": "R014",
+      "title": "Comparative climate modeling",
+      "year": 2023
+    },
+    "G0051": {
+      "amount_usd": 1060000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0051",
+      "researcher_id": "R026",
+      "title": "Longitudinal neuroscience",
+      "year": 2022
+    },
+    "G0052": {
+      "amount_usd": 330000,
+      "duration_months": 24,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0052",
+      "researcher_id": "R053",
+      "title": "Adaptive climate modeling",
+      "year": 2023
+    },
+    "G0053": {
+      "amount_usd": 530000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Civic Research Fund",
+      "id": "G0053",
+      "researcher_id": "R058",
+      "title": "Adaptive network theory",
+      "year": 2022
+    },
+    "G0054": {
+      "amount_usd": 845000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0054",
+      "researcher_id": "R030",
+      "title": "Robust neuroscience",
+      "year": 2018
+    },
+    "G0055": {
+      "amount_usd": 385000,
+      "duration_months": 24,
+      "field": "computational biology",
+      "funder": "Merrow Trust",
+      "id": "G0055",
+      "researcher_id": "R052",
+      "title": "Scaling computational biology",
+      "year": 2025
+    },
+    "G0056": {
+      "amount_usd": 1305000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0056",
+      "researcher_id": "R048",
+      "title": "Comparative cryptography",
+      "year": 2015
+    },
+    "G0057": {
+      "amount_usd": 805000,
+      "duration_months": 24,
+      "field": "neuroscience",
+      "funder": "Civic Research Fund",
+      "id": "G0057",
+      "researcher_id": "R027",
+      "title": "Comparative neuroscience",
+      "year": 2018
+    },
+    "G0058": {
+      "amount_usd": 1015000,
+      "duration_months": 12,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0058",
+      "researcher_id": "R027",
+      "title": "Scaling neuroscience",
+      "year": 2018
+    },
+    "G0059": {
+      "amount_usd": 515000,
+      "duration_months": 12,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0059",
+      "researcher_id": "R046",
+      "title": "Open climate modeling",
+      "year": 2015
+    },
+    "G0060": {
+      "amount_usd": 585000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0060",
+      "researcher_id": "R041",
+      "title": "Robust cryptography",
+      "year": 2016
+    },
+    "G0061": {
+      "amount_usd": 1270000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0061",
+      "researcher_id": "R042",
+      "title": "Foundations of network theory",
+      "year": 2015
+    },
+    "G0062": {
+      "amount_usd": 155000,
+      "duration_months": 24,
+      "field": "materials science",
+      "funder": "Civic Research Fund",
+      "id": "G0062",
+      "researcher_id": "R033",
+      "title": "Open materials science",
+      "year": 2017
+    },
+    "G0063": {
+      "amount_usd": 920000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0063",
+      "researcher_id": "R011",
+      "title": "Scaling cryptography",
+      "year": 2024
+    },
+    "G0064": {
+      "amount_usd": 940000,
+      "duration_months": 36,
+      "field": "network theory",
+      "funder": "Public Science Council",
+      "id": "G0064",
+      "researcher_id": "R036",
+      "title": "Open network theory",
+      "year": 2016
+    },
+    "G0065": {
+      "amount_usd": 370000,
+      "duration_months": 48,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0065",
+      "researcher_id": "R008",
+      "title": "Longitudinal cryptography",
+      "year": 2024
+    },
+    "G0066": {
+      "amount_usd": 400000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0066",
+      "researcher_id": "R028",
+      "title": "Longitudinal cryptography",
+      "year": 2015
+    },
+    "G0067": {
+      "amount_usd": 1270000,
+      "duration_months": 48,
+      "field": "network theory",
+      "funder": "Civic Research Fund",
+      "id": "G0067",
+      "researcher_id": "R025",
+      "title": "Scaling network theory",
+      "year": 2016
+    },
+    "G0068": {
+      "amount_usd": 450000,
+      "duration_months": 36,
+      "field": "neuroscience",
+      "funder": "Halden Foundation",
+      "id": "G0068",
+      "researcher_id": "R027",
+      "title": "Scaling neuroscience",
+      "year": 2018
+    },
+    "G0069": {
+      "amount_usd": 1280000,
+      "duration_months": 48,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0069",
+      "researcher_id": "R052",
+      "title": "Open computational biology",
+      "year": 2020
+    },
+    "G0070": {
+      "amount_usd": 805000,
+      "duration_months": 36,
+      "field": "climate modeling",
+      "funder": "Halden Foundation",
+      "id": "G0070",
+      "researcher_id": "R029",
+      "title": "Foundations of climate modeling",
+      "year": 2015
+    },
+    "G0071": {
+      "amount_usd": 280000,
+      "duration_months": 12,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0071",
+      "researcher_id": "R006",
+      "title": "Longitudinal computational biology",
+      "year": 2024
+    },
+    "G0072": {
+      "amount_usd": 515000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0072",
+      "researcher_id": "R034",
+      "title": "Adaptive materials science",
+      "year": 2021
+    },
+    "G0073": {
+      "amount_usd": 440000,
+      "duration_months": 24,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0073",
+      "researcher_id": "R054",
+      "title": "Open climate modeling",
+      "year": 2025
+    },
+    "G0074": {
+      "amount_usd": 555000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0074",
+      "researcher_id": "R028",
+      "title": "Scaling cryptography",
+      "year": 2025
+    },
+    "G0075": {
+      "amount_usd": 615000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0075",
+      "researcher_id": "R056",
+      "title": "Adaptive materials science",
+      "year": 2023
+    },
+    "G0076": {
+      "amount_usd": 705000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Halden Foundation",
+      "id": "G0076",
+      "researcher_id": "R058",
+      "title": "Adaptive network theory",
+      "year": 2022
+    },
+    "G0077": {
+      "amount_usd": 975000,
+      "duration_months": 36,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0077",
+      "researcher_id": "R037",
+      "title": "Robust climate modeling",
+      "year": 2018
+    },
+    "G0078": {
+      "amount_usd": 1350000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0078",
+      "researcher_id": "R034",
+      "title": "Open materials science",
+      "year": 2019
+    },
+    "G0079": {
+      "amount_usd": 1325000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0079",
+      "researcher_id": "R057",
+      "title": "Distributed network theory",
+      "year": 2016
+    },
+    "G0080": {
+      "amount_usd": 1250000,
+      "duration_months": 36,
+      "field": "computational biology",
+      "funder": "Public Science Council",
+      "id": "G0080",
+      "researcher_id": "R020",
+      "title": "Scaling computational biology",
+      "year": 2023
+    },
+    "G0081": {
+      "amount_usd": 1330000,
+      "duration_months": 24,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0081",
+      "researcher_id": "R030",
+      "title": "Distributed neuroscience",
+      "year": 2019
+    },
+    "G0082": {
+      "amount_usd": 310000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0082",
+      "researcher_id": "R007",
+      "title": "Adaptive cryptography",
+      "year": 2023
+    },
+    "G0083": {
+      "amount_usd": 850000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0083",
+      "researcher_id": "R027",
+      "title": "Scaling neuroscience",
+      "year": 2022
+    },
+    "G0084": {
+      "amount_usd": 935000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Public Science Council",
+      "id": "G0084",
+      "researcher_id": "R034",
+      "title": "Robust materials science",
+      "year": 2017
+    },
+    "G0085": {
+      "amount_usd": 400000,
+      "duration_months": 12,
+      "field": "materials science",
+      "funder": "Public Science Council",
+      "id": "G0085",
+      "researcher_id": "R051",
+      "title": "Distributed materials science",
+      "year": 2025
+    },
+    "G0086": {
+      "amount_usd": 400000,
+      "duration_months": 36,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0086",
+      "researcher_id": "R050",
+      "title": "Scaling climate modeling",
+      "year": 2022
+    },
+    "G0087": {
+      "amount_usd": 300000,
+      "duration_months": 24,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0087",
+      "researcher_id": "R030",
+      "title": "Robust neuroscience",
+      "year": 2017
+    },
+    "G0088": {
+      "amount_usd": 1095000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0088",
+      "researcher_id": "R028",
+      "title": "Adaptive cryptography",
+      "year": 2024
+    },
+    "G0089": {
+      "amount_usd": 475000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0089",
+      "researcher_id": "R048",
+      "title": "Open cryptography",
+      "year": 2017
+    },
+    "G0090": {
+      "amount_usd": 475000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0090",
+      "researcher_id": "R060",
+      "title": "Foundations of cryptography",
+      "year": 2025
+    },
+    "G0091": {
+      "amount_usd": 100000,
+      "duration_months": 18,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0091",
+      "researcher_id": "R007",
+      "title": "Robust cryptography",
+      "year": 2018
+    },
+    "G0092": {
+      "amount_usd": 1195000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0092",
+      "researcher_id": "R019",
+      "title": "Foundations of cryptography",
+      "year": 2024
+    },
+    "G0093": {
+      "amount_usd": 240000,
+      "duration_months": 18,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0093",
+      "researcher_id": "R054",
+      "title": "Robust climate modeling",
+      "year": 2022
+    },
+    "G0094": {
+      "amount_usd": 470000,
+      "duration_months": 48,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0094",
+      "researcher_id": "R011",
+      "title": "Foundations of cryptography",
+      "year": 2021
+    },
+    "G0095": {
+      "amount_usd": 940000,
+      "duration_months": 12,
+      "field": "network theory",
+      "funder": "Civic Research Fund",
+      "id": "G0095",
+      "researcher_id": "R036",
+      "title": "Distributed network theory",
+      "year": 2015
+    },
+    "G0096": {
+      "amount_usd": 1045000,
+      "duration_months": 48,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0096",
+      "researcher_id": "R041",
+      "title": "Robust cryptography",
+      "year": 2015
+    },
+    "G0097": {
+      "amount_usd": 830000,
+      "duration_months": 12,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0097",
+      "researcher_id": "R030",
+      "title": "Adaptive neuroscience",
+      "year": 2019
+    },
+    "G0098": {
+      "amount_usd": 225000,
+      "duration_months": 36,
+      "field": "computational biology",
+      "funder": "Public Science Council",
+      "id": "G0098",
+      "researcher_id": "R052",
+      "title": "Scaling computational biology",
+      "year": 2019
+    },
+    "G0099": {
+      "amount_usd": 460000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0099",
+      "researcher_id": "R033",
+      "title": "Comparative materials science",
+      "year": 2022
+    },
+    "G0100": {
+      "amount_usd": 790000,
+      "duration_months": 18,
+      "field": "climate modeling",
+      "funder": "Civic Research Fund",
+      "id": "G0100",
+      "researcher_id": "R053",
+      "title": "Robust climate modeling",
+      "year": 2015
+    },
+    "G0101": {
+      "amount_usd": 1295000,
+      "duration_months": 48,
+      "field": "materials science",
+      "funder": "Public Science Council",
+      "id": "G0101",
+      "researcher_id": "R032",
+      "title": "Distributed materials science",
+      "year": 2016
+    },
+    "G0102": {
+      "amount_usd": 125000,
+      "duration_months": 12,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0102",
+      "researcher_id": "R036",
+      "title": "Open network theory",
+      "year": 2023
+    },
+    "G0103": {
+      "amount_usd": 245000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0103",
+      "researcher_id": "R040",
+      "title": "Comparative materials science",
+      "year": 2018
+    },
+    "G0104": {
+      "amount_usd": 940000,
+      "duration_months": 12,
+      "field": "neuroscience",
+      "funder": "Public Science Council",
+      "id": "G0104",
+      "researcher_id": "R026",
+      "title": "Open neuroscience",
+      "year": 2024
+    },
+    "G0105": {
+      "amount_usd": 120000,
+      "duration_months": 12,
+      "field": "climate modeling",
+      "funder": "Halden Foundation",
+      "id": "G0105",
+      "researcher_id": "R037",
+      "title": "Distributed climate modeling",
+      "year": 2016
+    },
+    "G0106": {
+      "amount_usd": 120000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0106",
+      "researcher_id": "R060",
+      "title": "Comparative cryptography",
+      "year": 2015
+    },
+    "G0107": {
+      "amount_usd": 410000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0107",
+      "researcher_id": "R056",
+      "title": "Adaptive materials science",
+      "year": 2025
+    },
+    "G0108": {
+      "amount_usd": 1030000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Public Science Council",
+      "id": "G0108",
+      "researcher_id": "R057",
+      "title": "Open network theory",
+      "year": 2025
+    },
+    "G0109": {
+      "amount_usd": 1060000,
+      "duration_months": 18,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0109",
+      "researcher_id": "R014",
+      "title": "Robust climate modeling",
+      "year": 2021
+    },
+    "G0110": {
+      "amount_usd": 650000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Halden Foundation",
+      "id": "G0110",
+      "researcher_id": "R041",
+      "title": "Robust cryptography",
+      "year": 2017
+    },
+    "G0111": {
+      "amount_usd": 200000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0111",
+      "researcher_id": "R056",
+      "title": "Longitudinal materials science",
+      "year": 2024
+    },
+    "G0112": {
+      "amount_usd": 1015000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0112",
+      "researcher_id": "R025",
+      "title": "Robust network theory",
+      "year": 2023
+    },
+    "G0113": {
+      "amount_usd": 1185000,
+      "duration_months": 48,
+      "field": "network theory",
+      "funder": "Public Science Council",
+      "id": "G0113",
+      "researcher_id": "R057",
+      "title": "Comparative network theory",
+      "year": 2019
+    },
+    "G0114": {
+      "amount_usd": 1385000,
+      "duration_months": 18,
+      "field": "neuroscience",
+      "funder": "Civic Research Fund",
+      "id": "G0114",
+      "researcher_id": "R016",
+      "title": "Longitudinal neuroscience",
+      "year": 2016
+    },
+    "G0115": {
+      "amount_usd": 395000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0115",
+      "researcher_id": "R033",
+      "title": "Comparative materials science",
+      "year": 2021
+    },
+    "G0116": {
+      "amount_usd": 1355000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0116",
+      "researcher_id": "R019",
+      "title": "Adaptive cryptography",
+      "year": 2023
+    },
+    "G0117": {
+      "amount_usd": 735000,
+      "duration_months": 48,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0117",
+      "researcher_id": "R053",
+      "title": "Distributed climate modeling",
+      "year": 2020
+    },
+    "G0118": {
+      "amount_usd": 135000,
+      "duration_months": 36,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0118",
+      "researcher_id": "R047",
+      "title": "Distributed computational biology",
+      "year": 2022
+    },
+    "G0119": {
+      "amount_usd": 450000,
+      "duration_months": 24,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0119",
+      "researcher_id": "R051",
+      "title": "Distributed materials science",
+      "year": 2015
+    },
+    "G0120": {
+      "amount_usd": 75000,
+      "duration_months": 48,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0120",
+      "researcher_id": "R028",
+      "title": "Open cryptography",
+      "year": 2021
+    },
+    "G0121": {
+      "amount_usd": 70000,
+      "duration_months": 18,
+      "field": "materials science",
+      "funder": "Merrow Trust",
+      "id": "G0121",
+      "researcher_id": "R034",
+      "title": "Distributed materials science",
+      "year": 2023
+    },
+    "G0122": {
+      "amount_usd": 1100000,
+      "duration_months": 36,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0122",
+      "researcher_id": "R028",
+      "title": "Scaling cryptography",
+      "year": 2025
+    },
+    "G0123": {
+      "amount_usd": 270000,
+      "duration_months": 24,
+      "field": "climate modeling",
+      "funder": "Public Science Council",
+      "id": "G0123",
+      "researcher_id": "R029",
+      "title": "Scaling climate modeling",
+      "year": 2020
+    },
+    "G0124": {
+      "amount_usd": 345000,
+      "duration_months": 24,
+      "field": "network theory",
+      "funder": "Halden Foundation",
+      "id": "G0124",
+      "researcher_id": "R036",
+      "title": "Scaling network theory",
+      "year": 2015
+    },
+    "G0125": {
+      "amount_usd": 305000,
+      "duration_months": 18,
+      "field": "computational biology",
+      "funder": "Merrow Trust",
+      "id": "G0125",
+      "researcher_id": "R055",
+      "title": "Foundations of computational biology",
+      "year": 2015
+    },
+    "G0126": {
+      "amount_usd": 1065000,
+      "duration_months": 24,
+      "field": "computational biology",
+      "funder": "Civic Research Fund",
+      "id": "G0126",
+      "researcher_id": "R015",
+      "title": "Robust computational biology",
+      "year": 2018
+    },
+    "G0127": {
+      "amount_usd": 950000,
+      "duration_months": 48,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0127",
+      "researcher_id": "R026",
+      "title": "Foundations of neuroscience",
+      "year": 2020
+    },
+    "G0128": {
+      "amount_usd": 1340000,
+      "duration_months": 12,
+      "field": "network theory",
+      "funder": "Halden Foundation",
+      "id": "G0128",
+      "researcher_id": "R049",
+      "title": "Longitudinal network theory",
+      "year": 2022
+    },
+    "G0129": {
+      "amount_usd": 605000,
+      "duration_months": 18,
+      "field": "neuroscience",
+      "funder": "Merrow Trust",
+      "id": "G0129",
+      "researcher_id": "R030",
+      "title": "Scaling neuroscience",
+      "year": 2023
+    },
+    "G0130": {
+      "amount_usd": 485000,
+      "duration_months": 12,
+      "field": "neuroscience",
+      "funder": "Halden Foundation",
+      "id": "G0130",
+      "researcher_id": "R016",
+      "title": "Foundations of neuroscience",
+      "year": 2024
+    },
+    "G0131": {
+      "amount_usd": 610000,
+      "duration_months": 48,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0131",
+      "researcher_id": "R034",
+      "title": "Distributed materials science",
+      "year": 2024
+    },
+    "G0132": {
+      "amount_usd": 575000,
+      "duration_months": 12,
+      "field": "climate modeling",
+      "funder": "Merrow Trust",
+      "id": "G0132",
+      "researcher_id": "R029",
+      "title": "Foundations of climate modeling",
+      "year": 2024
+    },
+    "G0133": {
+      "amount_usd": 520000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0133",
+      "researcher_id": "R048",
+      "title": "Foundations of cryptography",
+      "year": 2025
+    },
+    "G0134": {
+      "amount_usd": 1295000,
+      "duration_months": 12,
+      "field": "network theory",
+      "funder": "Merrow Trust",
+      "id": "G0134",
+      "researcher_id": "R025",
+      "title": "Scaling network theory",
+      "year": 2025
+    },
+    "G0135": {
+      "amount_usd": 830000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0135",
+      "researcher_id": "R056",
+      "title": "Comparative materials science",
+      "year": 2016
+    },
+    "G0136": {
+      "amount_usd": 215000,
+      "duration_months": 18,
+      "field": "network theory",
+      "funder": "Public Science Council",
+      "id": "G0136",
+      "researcher_id": "R025",
+      "title": "Comparative network theory",
+      "year": 2021
+    },
+    "G0137": {
+      "amount_usd": 1070000,
+      "duration_months": 36,
+      "field": "materials science",
+      "funder": "Halden Foundation",
+      "id": "G0137",
+      "researcher_id": "R022",
+      "title": "Open materials science",
+      "year": 2018
+    },
+    "G0138": {
+      "amount_usd": 815000,
+      "duration_months": 12,
+      "field": "cryptography",
+      "funder": "Civic Research Fund",
+      "id": "G0138",
+      "researcher_id": "R048",
+      "title": "Distributed cryptography",
+      "year": 2021
+    },
+    "G0139": {
+      "amount_usd": 1290000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Public Science Council",
+      "id": "G0139",
+      "researcher_id": "R008",
+      "title": "Open cryptography",
+      "year": 2017
+    },
+    "G0140": {
+      "amount_usd": 1040000,
+      "duration_months": 24,
+      "field": "cryptography",
+      "funder": "Merrow Trust",
+      "id": "G0140",
+      "researcher_id": "R024",
+      "title": "Foundations of cryptography",
+      "year": 2023
+    }
+  },
+  "institutions": {
+    "I001": {
+      "city": "Aveiro",
+      "country": "Portugal",
+      "founded": 1975,
+      "id": "I001",
+      "name": "Northgate Institute"
+    },
+    "I002": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "founded": 1885,
+      "id": "I002",
+      "name": "Ashford University"
+    },
+    "I003": {
+      "city": "Rosario",
+      "country": "Argentina",
+      "founded": 1935,
+      "id": "I003",
+      "name": "Verity Research Center"
+    },
+    "I004": {
+      "city": "Leuven",
+      "country": "Belgium",
+      "founded": 1850,
+      "id": "I004",
+      "name": "Kestrel Polytechnic"
+    },
+    "I005": {
+      "city": "Dunedin",
+      "country": "New Zealand",
+      "founded": 1880,
+      "id": "I005",
+      "name": "Brightwater Institute"
+    },
+    "I006": {
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "founded": 1880,
+      "id": "I006",
+      "name": "Lowell University"
+    },
+    "I007": {
+      "city": "Galway",
+      "country": "Ireland",
+      "founded": 1895,
+      "id": "I007",
+      "name": "Halloway Research Center"
+    },
+    "I008": {
+      "city": "Malmo",
+      "country": "Sweden",
+      "founded": 1975,
+      "id": "I008",
+      "name": "Ridgemont Polytechnic"
+    },
+    "I009": {
+      "city": "Ljubljana",
+      "country": "Slovenia",
+      "founded": 1945,
+      "id": "I009",
+      "name": "Calder Institute"
+    },
+    "I010": {
+      "city": "Tampere",
+      "country": "Finland",
+      "founded": 1925,
+      "id": "I010",
+      "name": "Wexford University"
+    },
+    "I011": {
+      "city": "Graz",
+      "country": "Austria",
+      "founded": 1890,
+      "id": "I011",
+      "name": "Pinehurst Research Center"
+    },
+    "I012": {
+      "city": "Bergen",
+      "country": "Norway",
+      "founded": 1895,
+      "id": "I012",
+      "name": "Thornbury Polytechnic"
+    }
+  },
+  "researchers": {
+    "R001": {
+      "collaborator_ids": [
+        "R005",
+        "R010"
+      ],
+      "field": "climate modeling",
+      "id": "R001",
+      "institution_id": "I004",
+      "name": "Tomas Haddad",
+      "start_year": 2001
+    },
+    "R002": {
+      "collaborator_ids": [
+        "R005",
+        "R016",
+        "R049"
+      ],
+      "field": "computational biology",
+      "id": "R002",
+      "institution_id": "I007",
+      "name": "Yuki Moreau",
+      "start_year": 2003
+    },
+    "R003": {
+      "collaborator_ids": [
+        "R009",
+        "R028"
+      ],
+      "field": "network theory",
+      "id": "R003",
+      "institution_id": "I002",
+      "name": "Kwame Tanaka",
+      "start_year": 2005
+    },
+    "R004": {
+      "collaborator_ids": [
+        "R017",
+        "R035",
+        "R041"
+      ],
+      "field": "computational biology",
+      "id": "R004",
+      "institution_id": "I005",
+      "name": "Ingrid Ellis",
+      "start_year": 2018
+    },
+    "R005": {
+      "collaborator_ids": [],
+      "field": "neuroscience",
+      "id": "R005",
+      "institution_id": "I003",
+      "name": "Hugo Novak",
+      "start_year": 2002
+    },
+    "R006": {
+      "collaborator_ids": [
+        "R018"
+      ],
+      "field": "computational biology",
+      "id": "R006",
+      "institution_id": "I008",
+      "name": "Omar Moreau",
+      "start_year": 2011
+    },
+    "R007": {
+      "collaborator_ids": [
+        "R010",
+        "R025"
+      ],
+      "field": "cryptography",
+      "id": "R007",
+      "institution_id": "I003",
+      "name": "Dimitri Novak",
+      "start_year": 2017
+    },
+    "R008": {
+      "collaborator_ids": [
+        "R004",
+        "R055"
+      ],
+      "field": "cryptography",
+      "id": "R008",
+      "institution_id": "I004",
+      "name": "Priya Kaur",
+      "start_year": 2018
+    },
+    "R009": {
+      "collaborator_ids": [],
+      "field": "neuroscience",
+      "id": "R009",
+      "institution_id": "I010",
+      "name": "Priya Novak",
+      "start_year": 2002
+    },
+    "R010": {
+      "collaborator_ids": [
+        "R004",
+        "R031",
+        "R045"
+      ],
+      "field": "materials science",
+      "id": "R010",
+      "institution_id": "I011",
+      "name": "Tomas Novak",
+      "start_year": 2001
+    },
+    "R011": {
+      "collaborator_ids": [
+        "R024",
+        "R028",
+        "R033",
+        "R034"
+      ],
+      "field": "cryptography",
+      "id": "R011",
+      "institution_id": "I007",
+      "name": "Omar Moreau",
+      "start_year": 2019
+    },
+    "R012": {
+      "collaborator_ids": [
+        "R004",
+        "R036",
+        "R055"
+      ],
+      "field": "network theory",
+      "id": "R012",
+      "institution_id": "I007",
+      "name": "Anton Haddad",
+      "start_year": 2006
+    },
+    "R013": {
+      "collaborator_ids": [
+        "R020",
+        "R044"
+      ],
+      "field": "network theory",
+      "id": "R013",
+      "institution_id": "I004",
+      "name": "Mei Duarte",
+      "start_year": 2007
+    },
+    "R014": {
+      "collaborator_ids": [
+        "R042"
+      ],
+      "field": "climate modeling",
+      "id": "R014",
+      "institution_id": "I006",
+      "name": "Felix Vargas",
+      "start_year": 2014
+    },
+    "R015": {
+      "collaborator_ids": [
+        "R048",
+        "R055"
+      ],
+      "field": "computational biology",
+      "id": "R015",
+      "institution_id": "I002",
+      "name": "Ingrid Kaur",
+      "start_year": 2014
+    },
+    "R016": {
+      "collaborator_ids": [],
+      "field": "neuroscience",
+      "id": "R016",
+      "institution_id": "I004",
+      "name": "Hugo Duarte",
+      "start_year": 2009
+    },
+    "R017": {
+      "collaborator_ids": [],
+      "field": "cryptography",
+      "id": "R017",
+      "institution_id": "I010",
+      "name": "Rafael Moreau",
+      "start_year": 2014
+    },
+    "R018": {
+      "collaborator_ids": [
+        "R014"
+      ],
+      "field": "climate modeling",
+      "id": "R018",
+      "institution_id": "I007",
+      "name": "Ingrid Ellis",
+      "start_year": 2007
+    },
+    "R019": {
+      "collaborator_ids": [
+        "R028",
+        "R045",
+        "R052"
+      ],
+      "field": "cryptography",
+      "id": "R019",
+      "institution_id": "I003",
+      "name": "Dimitri Novak",
+      "start_year": 1999
+    },
+    "R020": {
+      "collaborator_ids": [
+        "R005",
+        "R006",
+        "R018",
+        "R027"
+      ],
+      "field": "computational biology",
+      "id": "R020",
+      "institution_id": "I001",
+      "name": "Nadia Haddad",
+      "start_year": 2017
+    },
+    "R021": {
+      "collaborator_ids": [
+        "R020",
+        "R054"
+      ],
+      "field": "materials science",
+      "id": "R021",
+      "institution_id": "I001",
+      "name": "Yuki Ellis",
+      "start_year": 2011
+    },
+    "R022": {
+      "collaborator_ids": [
+        "R006"
+      ],
+      "field": "materials science",
+      "id": "R022",
+      "institution_id": "I002",
+      "name": "Hugo Ellis",
+      "start_year": 2010
+    },
+    "R023": {
+      "collaborator_ids": [
+        "R005",
+        "R008",
+        "R019",
+        "R038"
+      ],
+      "field": "cryptography",
+      "id": "R023",
+      "institution_id": "I007",
+      "name": "Yuki Vargas",
+      "start_year": 2002
+    },
+    "R024": {
+      "collaborator_ids": [
+        "R015",
+        "R031",
+        "R052"
+      ],
+      "field": "cryptography",
+      "id": "R024",
+      "institution_id": "I007",
+      "name": "Kwame Bauer",
+      "start_year": 1998
+    },
+    "R025": {
+      "collaborator_ids": [
+        "R017",
+        "R029"
+      ],
+      "field": "network theory",
+      "id": "R025",
+      "institution_id": "I011",
+      "name": "Kwame Ellis",
+      "start_year": 2012
+    },
+    "R026": {
+      "collaborator_ids": [
+        "R004",
+        "R047"
+      ],
+      "field": "neuroscience",
+      "id": "R026",
+      "institution_id": "I011",
+      "name": "Amara Tanaka",
+      "start_year": 2000
+    },
+    "R027": {
+      "collaborator_ids": [
+        "R004"
+      ],
+      "field": "neuroscience",
+      "id": "R027",
+      "institution_id": "I011",
+      "name": "Anton Okonkwo",
+      "start_year": 2017
+    },
+    "R028": {
+      "collaborator_ids": [
+        "R038",
+        "R040",
+        "R050",
+        "R059"
+      ],
+      "field": "cryptography",
+      "id": "R028",
+      "institution_id": "I012",
+      "name": "Rafael Haddad",
+      "start_year": 2009
+    },
+    "R029": {
+      "collaborator_ids": [
+        "R015",
+        "R057"
+      ],
+      "field": "climate modeling",
+      "id": "R029",
+      "institution_id": "I011",
+      "name": "Yuki Novak",
+      "start_year": 2006
+    },
+    "R030": {
+      "collaborator_ids": [
+        "R015",
+        "R037"
+      ],
+      "field": "neuroscience",
+      "id": "R030",
+      "institution_id": "I002",
+      "name": "Kwame Ellis",
+      "start_year": 2019
+    },
+    "R031": {
+      "collaborator_ids": [
+        "R017",
+        "R018",
+        "R038"
+      ],
+      "field": "neuroscience",
+      "id": "R031",
+      "institution_id": "I003",
+      "name": "Rosa Vargas",
+      "start_year": 2022
+    },
+    "R032": {
+      "collaborator_ids": [
+        "R024",
+        "R033",
+        "R056"
+      ],
+      "field": "materials science",
+      "id": "R032",
+      "institution_id": "I004",
+      "name": "Tomas Novak",
+      "start_year": 2013
+    },
+    "R033": {
+      "collaborator_ids": [
+        "R048"
+      ],
+      "field": "materials science",
+      "id": "R033",
+      "institution_id": "I012",
+      "name": "Soren Bauer",
+      "start_year": 2008
+    },
+    "R034": {
+      "collaborator_ids": [
+        "R037",
+        "R049",
+        "R057"
+      ],
+      "field": "materials science",
+      "id": "R034",
+      "institution_id": "I003",
+      "name": "Omar Lindqvist",
+      "start_year": 2011
+    },
+    "R035": {
+      "collaborator_ids": [],
+      "field": "climate modeling",
+      "id": "R035",
+      "institution_id": "I004",
+      "name": "Anton Duarte",
+      "start_year": 2014
+    },
+    "R036": {
+      "collaborator_ids": [
+        "R020"
+      ],
+      "field": "network theory",
+      "id": "R036",
+      "institution_id": "I001",
+      "name": "Priya Haddad",
+      "start_year": 2016
+    },
+    "R037": {
+      "collaborator_ids": [
+        "R001",
+        "R017",
+        "R047"
+      ],
+      "field": "climate modeling",
+      "id": "R037",
+      "institution_id": "I003",
+      "name": "Hugo Reyes",
+      "start_year": 2006
+    },
+    "R038": {
+      "collaborator_ids": [
+        "R004",
+        "R041"
+      ],
+      "field": "cryptography",
+      "id": "R038",
+      "institution_id": "I011",
+      "name": "Soren Vargas",
+      "start_year": 2008
+    },
+    "R039": {
+      "collaborator_ids": [
+        "R007",
+        "R028"
+      ],
+      "field": "network theory",
+      "id": "R039",
+      "institution_id": "I006",
+      "name": "Lena Tanaka",
+      "start_year": 2005
+    },
+    "R040": {
+      "collaborator_ids": [
+        "R012",
+        "R037"
+      ],
+      "field": "materials science",
+      "id": "R040",
+      "institution_id": "I007",
+      "name": "Ingrid Moreau",
+      "start_year": 2019
+    },
+    "R041": {
+      "collaborator_ids": [
+        "R001",
+        "R008",
+        "R052"
+      ],
+      "field": "cryptography",
+      "id": "R041",
+      "institution_id": "I003",
+      "name": "Mei Novak",
+      "start_year": 2020
+    },
+    "R042": {
+      "collaborator_ids": [],
+      "field": "network theory",
+      "id": "R042",
+      "institution_id": "I004",
+      "name": "Tomas Novak",
+      "start_year": 2017
+    },
+    "R043": {
+      "collaborator_ids": [
+        "R028",
+        "R044",
+        "R050",
+        "R053"
+      ],
+      "field": "cryptography",
+      "id": "R043",
+      "institution_id": "I002",
+      "name": "Ingrid Nakamura",
+      "start_year": 2014
+    },
+    "R044": {
+      "collaborator_ids": [
+        "R017",
+        "R060"
+      ],
+      "field": "computational biology",
+      "id": "R044",
+      "institution_id": "I012",
+      "name": "Nadia Nakamura",
+      "start_year": 2020
+    },
+    "R045": {
+      "collaborator_ids": [
+        "R013",
+        "R055"
+      ],
+      "field": "cryptography",
+      "id": "R045",
+      "institution_id": "I011",
+      "name": "Priya Bauer",
+      "start_year": 2020
+    },
+    "R046": {
+      "collaborator_ids": [
+        "R049",
+        "R052",
+        "R053"
+      ],
+      "field": "climate modeling",
+      "id": "R046",
+      "institution_id": "I012",
+      "name": "Rafael Ellis",
+      "start_year": 2013
+    },
+    "R047": {
+      "collaborator_ids": [
+        "R028"
+      ],
+      "field": "computational biology",
+      "id": "R047",
+      "institution_id": "I009",
+      "name": "Marcus Okonkwo",
+      "start_year": 2005
+    },
+    "R048": {
+      "collaborator_ids": [
+        "R009",
+        "R038"
+      ],
+      "field": "cryptography",
+      "id": "R048",
+      "institution_id": "I002",
+      "name": "Yuki Petrov",
+      "start_year": 2015
+    },
+    "R049": {
+      "collaborator_ids": [
+        "R013",
+        "R039",
+        "R051"
+      ],
+      "field": "network theory",
+      "id": "R049",
+      "institution_id": "I006",
+      "name": "Felix Kaur",
+      "start_year": 2005
+    },
+    "R050": {
+      "collaborator_ids": [
+        "R011"
+      ],
+      "field": "climate modeling",
+      "id": "R050",
+      "institution_id": "I008",
+      "name": "Hugo Ellis",
+      "start_year": 2008
+    },
+    "R051": {
+      "collaborator_ids": [],
+      "field": "materials science",
+      "id": "R051",
+      "institution_id": "I008",
+      "name": "Hugo Novak",
+      "start_year": 2009
+    },
+    "R052": {
+      "collaborator_ids": [
+        "R044"
+      ],
+      "field": "computational biology",
+      "id": "R052",
+      "institution_id": "I010",
+      "name": "Rafael Haddad",
+      "start_year": 2002
+    },
+    "R053": {
+      "collaborator_ids": [],
+      "field": "climate modeling",
+      "id": "R053",
+      "institution_id": "I009",
+      "name": "Priya Reyes",
+      "start_year": 2011
+    },
+    "R054": {
+      "collaborator_ids": [
+        "R007",
+        "R008",
+        "R011"
+      ],
+      "field": "climate modeling",
+      "id": "R054",
+      "institution_id": "I004",
+      "name": "Felix Tanaka",
+      "start_year": 2004
+    },
+    "R055": {
+      "collaborator_ids": [
+        "R025",
+        "R030",
+        "R060"
+      ],
+      "field": "computational biology",
+      "id": "R055",
+      "institution_id": "I010",
+      "name": "Dimitri Moreau",
+      "start_year": 2014
+    },
+    "R056": {
+      "collaborator_ids": [
+        "R007",
+        "R051"
+      ],
+      "field": "materials science",
+      "id": "R056",
+      "institution_id": "I012",
+      "name": "Dimitri Ellis",
+      "start_year": 2010
+    },
+    "R057": {
+      "collaborator_ids": [
+        "R024",
+        "R026",
+        "R031",
+        "R053"
+      ],
+      "field": "network theory",
+      "id": "R057",
+      "institution_id": "I005",
+      "name": "Soren Haddad",
+      "start_year": 2001
+    },
+    "R058": {
+      "collaborator_ids": [
+        "R001",
+        "R029",
+        "R046",
+        "R057"
+      ],
+      "field": "network theory",
+      "id": "R058",
+      "institution_id": "I004",
+      "name": "Elena Silva",
+      "start_year": 2012
+    },
+    "R059": {
+      "collaborator_ids": [
+        "R001",
+        "R002",
+        "R025"
+      ],
+      "field": "cryptography",
+      "id": "R059",
+      "institution_id": "I002",
+      "name": "Clara Nakamura",
+      "start_year": 2018
+    },
+    "R060": {
+      "collaborator_ids": [
+        "R010",
+        "R051",
+        "R057"
+      ],
+      "field": "cryptography",
+      "id": "R060",
+      "institution_id": "I007",
+      "name": "Omar Lindqvist",
+      "start_year": 2007
+    }
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+results/
+
+# Private publishing notes. Not part of the release.
+PUSH.md
+CLAUDE_CODE_RUNBOOK.md

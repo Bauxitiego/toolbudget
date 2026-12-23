@@ -1,10 +1,8 @@
-"""Prove every task's minimal path actually solves that task.
+"""Verify that the minimal path of each task gives its answer.
 
-This is the part of the benchmark that has to be airtight. The efficiency ratio
-divides an agent's call count by `minimal_calls`, so if a recorded minimal path
-were wrong or insufficient, every efficiency number downstream would be wrong
-too. Validation replays each path against the environment and applies the task's
-declarative derivation, then checks the result equals the stored answer.
+The efficiency ratio uses `minimal_calls`, so an incorrect path would give incorrect ratios.
+The script executes each path, applies the derivation of the task and compares the result
+with the stored answer.
 
 Run:  python -m toolbudget.validate
 """
@@ -80,8 +78,7 @@ def validate_task(task: dict[str, Any]) -> tuple[bool, str]:
     if not check_answer(task["answer"], derived, task["checker"]):
         return False, f"derived {derived!r} but answer is {task['answer']!r}"
 
-    # A task whose answer is empty, zero, or trivially guessable is not a useful
-    # measurement, so treat those as validation failures rather than warnings.
+    # An empty or zero answer is easy to guess, so it is considered a validation failure.
     if task["checker"] == "exact_str" and not str(task["answer"]).strip():
         return False, "empty answer"
 

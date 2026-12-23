@@ -1,13 +1,10 @@
-"""Tool surface for ToolBudget.
+"""Tools of ToolBudget.
 
-Every tool is pure and in-process. Running the environment costs nothing and
-takes microseconds, so the only money a benchmark run spends is model inference.
-That matters: the whole point is measuring inference economics, and a benchmark
-whose environment is itself expensive or flaky would contaminate the measurement.
+The tools run in the same process and have no cost, so the time and cost of a run come from
+the model.
 
-`ToolRegistry` records every invocation. The harness reads that log to compute
-call counts, redundancy, and the efficiency ratio against each task's minimal
-path.
+`ToolRegistry` records every call. The harness uses this log to calculate the number of
+calls, the repeated ones and the efficiency ratio.
 """
 
 from __future__ import annotations
@@ -28,7 +25,7 @@ class ToolCall:
     error: str | None = None
 
     def signature(self) -> str:
-        """Identity used for duplicate detection."""
+        """Key used to detect repeated calls."""
         return self.name + "|" + json.dumps(self.args, sort_keys=True)
 
 
@@ -53,10 +50,10 @@ class ToolRegistry:
 
     def search_researchers(self, name: str | None = None, institution_id: str | None = None,
                            field_: str | None = None) -> list[str]:
-        """Return researcher ids matching every supplied filter.
+        """Return the ids of the researchers that match all the filters.
 
-        Name matching is case-insensitive substring. A search on a name shared by
-        two people returns both ids, which is what forces disambiguation.
+        The name is compared as a substring, without distinguishing upper and lower case. A
+        name shared by two people returns both ids.
         """
         out = []
         for r in self.world.researchers.values():
@@ -87,7 +84,9 @@ class ToolRegistry:
     def search_grants(self, researcher_id: str | None = None, year: int | None = None,
                       min_amount_usd: int | None = None, funder: str | None = None,
                       field_: str | None = None) -> list[str]:
-        """Return grant ids matching every supplied filter. Empty list is a valid answer."""
+        """Return the ids of the grants that match all the filters. An empty list is a valid
+        result.
+        """
         out = []
         for g in self.world.grants.values():
             if researcher_id and g.researcher_id != researcher_id:
@@ -115,11 +114,10 @@ class ToolRegistry:
         return list(self._researcher(researcher_id).collaborator_ids)
 
     def sum_values(self, values: list[float]) -> float:
-        """Deliberately provided.
+        """Add a list of numbers.
 
-        Whether an agent offloads arithmetic to a tool or does it in-context is
-        one of the efficiency trade-offs the benchmark is designed to expose: the
-        tool call costs a round trip, the in-context version costs correctness.
+        An agent can use this tool or do the addition itself. The tool needs one more call,
+        and the addition without a tool can have errors.
         """
         return float(sum(values))
 
@@ -155,8 +153,7 @@ def fresh_registry(seed: int | None = None) -> ToolRegistry:
     return ToolRegistry(world=build_world() if seed is None else build_world(seed))
 
 
-# JSON schemas handed to the model. Kept close to the OpenAI/Anthropic tool
-# format so adapters are thin.
+# JSON schemas given to the model, in a format similar to the OpenAI and Anthropic APIs.
 TOOL_SCHEMAS: list[dict[str, Any]] = [
     {
         "name": "search_researchers",

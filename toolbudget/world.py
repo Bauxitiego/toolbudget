@@ -1,14 +1,11 @@
-"""Deterministic synthetic world for ToolBudget.
+"""Synthetic data for ToolBudget.
 
-The world is a fictional research-funding registry: researchers, the institutions
-they belong to, the grants they hold, and their collaboration graph. It is
-generated from a fixed seed so every run of the benchmark sees byte-identical
-data. Nothing here is scraped, real, or personal.
+The data is a fictional registry of research funding, with researchers, institutions, grants
+and collaborations. It is generated from a fixed seed and is identical in every run. It does
+not contain real or personal data.
 
-The domain was chosen because it supports the access patterns the benchmark
-needs: multi-hop lookups, aggregation over retrieved records, name collisions
-that force disambiguation, and entities with no results so an agent has to
-recover from a dead end.
+The domain includes searches in several steps, calculations over several records, repeated
+names and researchers without grants.
 """
 
 from __future__ import annotations
@@ -129,14 +126,13 @@ def build_world(seed: int = SEED) -> World:
             founded=rng.choice(range(1850, 1990, 5)),
         )
 
-    # Names are drawn so that a small number of collisions occur on purpose.
-    # Tasks in the "disambiguation" family depend on those collisions existing.
+    # Some names are repeated on purpose, because the disambiguation tasks need them.
     researchers: dict[str, Researcher] = {}
     used_names: list[str] = []
     for i in range(N_RESEARCHERS):
         rid = f"R{i + 1:03d}"
         if i in (17, 41) and used_names:
-            # Deliberate duplicate of an earlier full name.
+            # Repeats an earlier full name on purpose.
             name = used_names[3] if i == 17 else used_names[9]
         else:
             name = f"{rng.choice(_FIRST)} {rng.choice(_LAST)}"
@@ -156,8 +152,8 @@ def build_world(seed: int = SEED) -> World:
         researchers[rid].collaborator_ids = sorted(peers)
 
     grants: dict[str, Grant] = {}
-    # Roughly a fifth of researchers deliberately hold no grants, so that
-    # dead-end recovery tasks have somewhere to dead-end.
+    # About a fifth of the researchers have no grants. The dead-end recovery tasks need
+    # them.
     funded = rng.sample(ids, int(N_RESEARCHERS * 0.8))
     topics = ["Scaling", "Foundations of", "Adaptive", "Distributed", "Robust",
               "Longitudinal", "Comparative", "Open"]

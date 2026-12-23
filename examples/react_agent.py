@@ -1,21 +1,16 @@
-"""Reference ReAct agent showing how to plug a real model into ToolBudget.
+"""Example agents for ToolBudget.
 
-No vendor SDK is imported here. You supply `chat_fn`, a callable that takes
-messages plus tool schemas and returns a reply, and this file adapts it to the
-harness. That keeps the benchmark neutral: adding a provider means writing about
-twenty lines, not patching the package.
+The SDK of a provider is not imported. The user gives `chat_fn`, a function that receives
+the messages and the tool schemas and returns a reply, and this file adapts it to the
+harness.
 
-The three architectures below are the ones the benchmark is most useful for
-comparing, because they trade accuracy against spend in opposite directions:
+  ReActAgent          one loop, which stops when the model does not call more tools
+  PlanThenExecute     writes a plan first and then executes it
+  RetryAgent          runs another agent up to N times
 
-  ReActAgent          one loop, tools available, stop when the model stops
-  PlanThenExecute     force a plan first, then execute it without replanning
-  RetryAgent          wrap a cheap agent in N independent retries
-
-RetryAgent is the interesting one. If a cheap model at 60 percent success is run
-twice, its effective success rate is 1 - 0.4^2 = 84 percent, often for less money
-than one call to an expensive model at 90 percent. Cost per success is the metric
-that makes that visible; accuracy alone hides it.
+If a model has a success rate of 60 percent and is run twice, the success rate with
+independent attempts is 1 - 0.4^2 = 84 percent. The cost per success allows comparing this
+option with one call to a more expensive model.
 """
 
 from __future__ import annotations
@@ -39,7 +34,7 @@ SYSTEM = (
 
 
 class ReActAgent:
-    """Single tool-use loop. The baseline every other architecture is measured against."""
+    """One loop with tools. The other agents are compared with this one."""
 
     def __init__(self, chat_fn: ChatFn, name: str = "react", max_steps: int = 20):
         self.chat_fn = chat_fn
@@ -71,12 +66,10 @@ class ReActAgent:
 
 
 class PlanThenExecuteAgent(ReActAgent):
-    """Ask for a plan first, then execute without replanning.
+    """Ask for a plan first and then execute it.
 
-    Usually spends more prompt tokens up front and fewer tool calls overall.
-    Whether that trade is worth it is precisely what the benchmark measures, and
-    the answer differs by tier: planning tends to pay off at L3 and L4 and to be
-    pure overhead at L1.
+    It uses more prompt tokens at the beginning and is expected to need fewer tool calls. In
+    the L1 tasks, the plan is only an additional cost.
     """
 
     def __init__(self, chat_fn: ChatFn, name: str = "plan-execute", max_steps: int = 20):
@@ -115,12 +108,11 @@ class PlanThenExecuteAgent(ReActAgent):
 
 
 class RetryAgent:
-    """Run an inner agent up to `attempts` times, keeping the first non-empty answer.
+    """Run an agent up to `attempts` times and return the first answer that is not empty.
 
-    Note the honest limitation: without a verifier the agent cannot tell a wrong
-    answer from a right one, so this only helps when failures are empty or throw
-    rather than confidently wrong. Report both variants when you use it. Pass a
-    `verifier` to model the case where cheap checking is available.
+    Without a `verifier`, a wrong answer cannot be detected, and the retries only help when
+    the answer is empty or there is an error. The results with and without a verifier should
+    be reported separately.
     """
 
     def __init__(self, inner, attempts: int = 3, verifier: Callable[[Any], bool] | None = None):

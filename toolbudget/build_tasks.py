@@ -1,15 +1,11 @@
-"""Generate the ToolBudget seed task set.
+"""Generate the ToolBudget tasks.
 
-Tasks are constructed from the world rather than written by hand, so the answer
-and the minimal tool-call path are correct by construction rather than by
-assertion. Each task carries a `derivation`: a small declarative recipe for
-computing the answer from the results of the minimal path. `validate.py` replays
-the path and applies the derivation, which is what proves the path is genuinely
-sufficient to solve the task.
+The tasks are generated from the data of the environment. Each one has a `derivation`, which
+describes how to calculate the answer from the results of the minimal path. `validate.py`
+executes the path, applies the derivation and compares the result with the stored answer.
 
-The minimal path is the efficiency denominator for the whole benchmark, so it
-has to be defensible. Where a task admits several equally short solutions, the
-recorded path is one of them and `minimal_calls` is the count they share.
+When a task has several paths with the same minimum length, one of them is recorded.
+`minimal_calls` is the length.
 """
 
 from __future__ import annotations
@@ -280,10 +276,9 @@ def main() -> None:
         for t in tasks:
             fh.write(json.dumps(t, sort_keys=True) + "\n")
 
-    # `datasets` infers a schema per column, and `minimal_path[].args` has
-    # different keys per task, which breaks inference. The HF-facing export
-    # flattens those two columns to JSON strings so the dataset loads with no
-    # explicit features block. The canonical file stays structured.
+    # `datasets` infers one schema for each column, and the arguments in `minimal_path` are
+    # different for each task. In the file for Hugging Face, two columns are converted to
+    # JSON strings. The main file keeps the original structure.
     with (data / "tasks_hf.jsonl").open("w") as fh:
         for t in tasks:
             flat = dict(t)

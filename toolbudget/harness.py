@@ -1,10 +1,8 @@
 """Runner for ToolBudget.
 
-Model-agnostic by design. An agent is anything with a `name` and a `solve`
-method; the harness hands it the task prompt, the tool schemas, and a session
-object, then measures what it did. No vendor SDK is imported anywhere in this
-package, so nobody needs an API key to run the reference agents or to check that
-the benchmark itself behaves.
+An agent is an object with a `name` and a `solve` method. The harness gives it the task, the
+tool schemas and a session, and records its calls. No provider SDK is imported, so the
+reference agents do not need an API key.
 
     python -m toolbudget.harness            # runs the reference agents
 """
@@ -30,7 +28,7 @@ class Usage:
 
 
 class ToolSession:
-    """What an agent is given to interact with the environment."""
+    """Interface between an agent and the environment."""
 
     def __init__(self, registry: ToolRegistry, max_calls: int = 60):
         self._reg = registry
@@ -41,7 +39,7 @@ class ToolSession:
         return TOOL_SCHEMAS
 
     def call(self, name: str, args: dict[str, Any]) -> Any:
-        """Invoke a tool. Returns the result, or an error dict the agent must handle."""
+        """Call a tool. Returns the result, or a dictionary with the error."""
         if len(self._reg.log) >= self.max_calls:
             raise RuntimeError(f"call budget of {self.max_calls} exhausted")
         rec = self._reg.call(name, args)
@@ -61,16 +59,15 @@ class Agent(Protocol):
 
 
 # --------------------------------------------------------------------------
-# Reference agents. These exist so the harness is testable without spending a
-# cent, and so every real agent has a floor and a ceiling to be compared against.
+# Reference agents. They are used to test the harness without a model, and they give
+# reference values for the other agents.
 # --------------------------------------------------------------------------
 
 class OracleAgent:
-    """Replays each task's minimal path. Efficiency ratio 1.0 by construction.
+    """Executes the minimal path of each task, so its efficiency ratio is 1.0.
 
-    This is the floor on cost, not a realistic agent: it is handed the answer
-    path. Its value is as a denominator and as a check that the environment
-    behaves identically under the harness and under the validator.
+    It is not a realistic agent, because it receives the path. It gives the lowest number of
+    calls and verifies that the environment gives the same results as in the validator.
     """
 
     name = "oracle"
@@ -91,11 +88,10 @@ class OracleAgent:
 
 
 class WastefulOracleAgent(OracleAgent):
-    """The oracle, but it re-reads every record once more before answering.
+    """Oracle that reads every record twice.
 
-    Models the common real failure of an agent that loses track of what it has
-    already fetched. Same success rate as the oracle, roughly double the calls,
-    which is exactly the pattern accuracy-only benchmarks are blind to.
+    It represents an agent that repeats calls. Its success rate is the same as the oracle,
+    with about twice the number of calls.
     """
 
     name = "oracle+redundant"
@@ -125,7 +121,7 @@ def run_task(agent: Agent, task: dict[str, Any], max_calls: int = 60) -> TaskRun
     usage = Usage()
     try:
         answer, usage = agent.solve(task["prompt"], session)
-    except Exception as exc:  # noqa: BLE001 - an agent blowing up is a data point
+    except Exception as exc:  # noqa: BLE001 (an exception in the agent is recorded as a failure)
         err = f"{type(exc).__name__}: {exc}"
     latency = time.perf_counter() - started
 
@@ -163,7 +159,7 @@ def load_tasks(path: str | Path | None = None) -> list[dict[str, Any]]:
 
 def main() -> None:
     tasks = load_tasks()
-    # Illustrative prices only. Replace with the numbers your vendor charges today.
+    # Example prices. They should be replaced with the current prices of the provider.
     price = Price(prompt_per_mtok=3.0, completion_per_mtok=15.0)
 
     reports = []

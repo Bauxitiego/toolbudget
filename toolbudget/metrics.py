@@ -1,14 +1,9 @@
 """Metrics for ToolBudget.
 
-The headline number is cost per success, not cost per attempt. Reporting cost
-per attempt flatters expensive models: if a task can be retried, a model that
-succeeds 60 percent of the time at one cent per attempt is cheaper per solved
-task than one that succeeds 90 percent of the time at five cents.
-
-For independent retries the expected number of attempts to a first success is
-1/p, so expected spend to first success is cost_per_attempt / p. That single
-transformation reorders most model leaderboards, and it is the argument this
-benchmark exists to make.
+The main measure is the cost per success. For independent attempts, the expected number of
+attempts until the first success is 1/p, so the expected cost is cost_per_attempt / p. For
+example, a model with a success rate of 60 percent and a cost of one cent per attempt has a
+lower expected cost than a model with 90 percent and five cents.
 """
 
 from __future__ import annotations
@@ -20,10 +15,8 @@ from typing import Any
 
 @dataclass
 class Price:
-    """USD per million tokens. Supply current numbers yourself.
-
-    Deliberately not hard-coded with real vendor prices: they change often, and a
-    benchmark that ships stale prices produces confidently wrong economics.
+    """USD per million tokens, given by the user. The prices are not included in the package
+    because they change often.
     """
     prompt_per_mtok: float
     completion_per_mtok: float
@@ -52,7 +45,9 @@ class TaskRun:
 
     @property
     def efficiency_ratio(self) -> float:
-        """Calls made divided by calls required. 1.0 is optimal, lower is impossible."""
+        """Calls made divided by the minimum number of calls. The lowest value for a solved
+        task is 1.0.
+        """
         return self.n_calls / self.minimal_calls if self.minimal_calls else float("nan")
 
     @property
@@ -89,22 +84,21 @@ class Report:
         return self.total_cost() / self.n if self.n else float("nan")
 
     def cost_per_success(self) -> float:
-        """Total spend divided by tasks actually solved. The headline metric."""
+        """Total cost divided by the number of solved tasks."""
         s = len(self.successes)
         return self.total_cost() / s if s else float("inf")
 
     def expected_cost_to_first_success(self) -> float:
-        """cost_per_attempt / p, assuming independent retries.
+        """cost_per_attempt / p, for independent attempts.
 
-        Differs from cost_per_success whenever failures are cheaper or dearer
-        than successes, which they usually are: failures often burn more tokens
-        flailing, or fewer because the agent gave up early.
+        It is different from cost_per_success when the failed attempts have a different cost
+        from the successful ones.
         """
         p = self.success_rate
         return self.cost_per_attempt() / p if p > 0 else float("inf")
 
     def median_efficiency(self) -> float:
-        """Median over successes only. Efficiency on a failed task is meaningless."""
+        """Median over the solved tasks."""
         vals = [r.efficiency_ratio for r in self.successes]
         return statistics.median(vals) if vals else float("nan")
 
@@ -149,11 +143,10 @@ class Report:
 
 
 def pareto_frontier(reports: list[Report]) -> list[str]:
-    """Agents not dominated on both success rate and cost per success.
+    """Agents that are not dominated in success rate and cost per success.
 
-    An agent is dominated when another is at least as accurate and no more
-    expensive per solved task. The survivors are the only defensible choices;
-    everything else is strictly worse on both axes.
+    An agent is dominated when another one has at least the same success rate and is not
+    more expensive for each solved task.
     """
     pts = [(r.agent, r.success_rate, r.cost_per_success()) for r in reports]
     keep = []
